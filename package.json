@@ -1,0 +1,17 @@
+{
+	"name": "simple-weather-cli",
+	"version": "1.0.0",
+	"description": "A simple Node.js command-line tool to fetch the weather.",
+	"main": "weather.js",
+	"scripts": {
+		"start": "node weather.js"
+	},
+	"keywords": [
+		"weather",
+		"cli",
+		"nodejs",
+		"beginner-project"
+	],
+	"author": "",
+	"license": "MIT"
+}
